@@ -2,7 +2,7 @@
 
 # Hi there, I'm Tohid Kazi 👋
 
-### AI/ML Engineer | Data Scientist | Full-Stack Software Developer
+### AI/ML Engineer | AI Automation Engineer | Software Developer | Data Scientist
 
 **B.Tech in Artificial Intelligence & Data Science @ VIIT, Pune (2023–2027)**  
 *Building end-to-end NLP/ML pipelines, RAG architectures, multi-agent systems, and scalable RESTful web applications.*
