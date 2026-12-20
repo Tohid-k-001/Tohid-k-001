@@ -19,7 +19,7 @@
 ### 🚀 About Me
 
 - 🎓 Currently pursuing **B.Tech in Artificial Intelligence & Data Science** at **Vishwakarma Institute of Information Technology (VIIT), Pune** (CGPA: 7.89/10).
-- 🧠 Passionate about **Generative AI, RAG architectures, LangChain/LangGraph, NLP, and Full-Stack Development**.
+- 🧠 Passionate about **Data Analysis ,Generative AI, RAG architectures, LangChain/LangGraph, NLP, and Machine Learning**.
 - 💻 Solved **600+ algorithmic & analytical problems** across LeetCode, GeeksforGeeks, HackerRank, and Codeforces.
 - 📫 Reach me at: **tohidkazi9689@gmail.com**
 
