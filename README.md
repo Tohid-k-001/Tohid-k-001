@@ -99,3 +99,15 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Tohid-k-001&theme=tokyonight" alt="GitHub Streak" />
 </div>
+
+<div align="center">
+
+# Hi there, I'm Tohid Kazi 👋
+
+### AI/ML Engineer | Data Scientist | Full-Stack Software Developer
+
+**B.Tech in Artificial Intelligence & Data Science @ VIIT, Pune (2023–2027)**  
+*Building end-to-end NLP/ML pipelines, RAG architectures, multi-agent systems, and scalable RESTful web applications.*
+
+<img src="WtqnPushFB.jpg" width="220" style="border-radius: 50%; border: 3px solid #FF8A00; box-shadow: 0px 4px 15px rgba(0,0,0,0.3); margin-bottom: 15px;" alt="T
+
