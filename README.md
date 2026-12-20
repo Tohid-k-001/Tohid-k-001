@@ -40,17 +40,16 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-`LLMs` `RAG` `LangChain` `LangGraph` `Agentic AI` `MCP` `Prompt Engineering` `NLP` `Computer Vision` `YOLO` `Pandas` `NumPy`
+`LLMs` `RAG` `LangChain` `LangGraph` `Agentic AI` `Prompt Engineering` `NLP` `Pandas` `NumPy`
 
 **Backend, Frontend & Databases:**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-`REST APIs` `FAISS` `ChromaDB` `Weaviate` `HTML5` `CSS3`
+`REST APIs` `FAISS` `ChromaDB` `HTML5` `CSS3`
 
 **Cloud, DevOps & MLOps Tools:**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
